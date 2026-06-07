@@ -1660,6 +1660,14 @@ projects:
       backtest strategies, manage collaborators, and deploy live-trading
       workflows directly via natural-language prompts.
     category: finance-and-fintech
+  - name: Spraay x402 MCP Server
+    github_id: plagtech/spraay-x402-mcp
+    description: >-
+    Multi-chain x402 payment gateway MCP server with 161 tools across 39
+    categories. Batch payments, token swaps, bridges, escrow, AI inference,
+    staking, governance, oracles, geospatial, and GPU compute on Base,
+    Ethereum, Solana, and 10+ additional chains.
+    category: finance-and-fintech
   - name: XeroAPI/xero-mcp-server
     github_id: XeroAPI/xero-mcp-server
     description: >-
